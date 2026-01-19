@@ -1,0 +1,105 @@
+<!-- ده بيعرف المتصفح إن ده مستند HTML5 -->
+<!doctype html>
+<!-- بنفتح صفحة HTML وبنحدد اللغة إنجليزي -->
+<html lang="en">
+  <head>
+    <!-- بنحدد ترميز الصفحة علشان أي حروف تتعرض صح -->
+    <meta charset="utf-8">
+    <!-- علشان الصفحة تبقى متجاوبة مع أي شاشة، موبايل أو كمبيوتر -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- عنوان الصفحة اللي بيظهر فوق في التبويب -->
+    <title>Contact Us - ALshifaa</title>
+    <!-- ربط ملف CSS خارجي لو عايز تعديلات ستايل خاصة-->
+     <link rel="stylesheet" href="style.css"> 
+     <!-- أيقونة الموقع اللي بتظهر في التبويب -->
+    <link rel="shortcut icon" href="https://cdn-icons-png.flaticon.com/512/6730/6730268.png" type="image/x-icon">
+    <!-- ربط Bootstrap علشان نخلي التصميم متجاوب وسهل -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  </head>
+  <body>
+    <!-- الهيدر أو رأس الصفحة -->
+    <header>
+      <!-- شريط التنقل -->
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark ">
+        <!-- الحاوية بتاعت المحتوى -->
+        <div class="container-fluid">
+          <!-- اللوجو أو اسم الموقع -->
+          <a class="navbar-brand" href="index.html">
+            <!-- أيقونة SVG داخل اللوجو -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+              <path d="M8.5 5.034v1.1l.953-.55.5.867L9 7l.953.55-.5.866-.953-.55v1.1h-1v-1.1l-.953.55-.5-.866L7 7l-.953-.55.5-.866.953.55v-1.1zM13.25 9a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5a.25.25 0 0 0 .25-.25v-.5a.25.25 0 0 0-.25-.25zM13 11.25a.25.25 0 0 1 .25-.25h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5a.25.25 0 0 1-.25-.25zm.25 1.75a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5a.25.25 0 0 0 .25-.25v-.5a.25.25 0 0 0-.25-.25zm-11-4a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5A.25.25 0 0 0 3 9.75v-.5A.25.25 0 0 0 2.75 9zm0 2a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5a.25.25 0 0 0 .25-.25v-.5a.25.25 0 0 0-.25-.25zM2 13.25a.25.25 0 0 1 .25-.25h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5a.25.25 0 0 1-.25-.25z"/>
+              <path d="M5 1a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1a1 1 0 0 1 1 1v4h3a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h3V3a1 1 0 0 1 1-1zm2 14h2v-3H7zm3 0h1V3H5v12h1v-3a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1zm0-14H6v1h4zm2 7v7h3V8zm-8 7V8H1v7z"/>
+            </svg>
+          </a>
+          <!-- زرار الهامبرجر للموبايل -->
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                  aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <!-- قايمة التنقل اللي بتظهر أو تختفي حسب حجم الشاشة -->
+          <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+            <ul class="navbar-nav">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+              <li class="nav-item"><a class="nav-link" href="service.html">Services</a></li>
+              <li class="nav-item"><a class="nav-link" href="doctor.html">Doctors</a></li>
+              <li class="nav-item"><a class="nav-link" href="table.html">Times</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- المحتوى الرئيسي بتاع الصفحة -->
+    <main class="container-lg mt-4 ">
+      <!-- عنوان الصفحة -->
+      <h1 class="display-6 mb-3 text-md-center">Contact Us</h1>
+      <!-- وصف قصير للصفحة -->
+      <p class="lead mb-4 text-md-center ">We are here to answer your questions and provide support and assistance.</p>
+
+      <!-- نموذج الاتصال -->
+      <form class="mb-5">
+        <!-- حقل الاسم -->
+        <div class="mb-3">
+          <label class="form-label">Name</label>
+          <input type="text" class="form-control" placeholder="Enter your name">
+        </div>
+        <!-- حقل الإيميل -->
+        <div class="mb-3">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" placeholder="example@email.com">
+        </div>
+        <!-- حقل التليفون -->
+        <div class="mb-3">
+          <label class="form-label">Phone</label>
+          <input type="tel" class="form-control" placeholder="Enter your phone">
+        </div>
+        <!-- حقل الرسالة -->
+        <div class="mb-3">
+          <label class="form-label">Message</label>
+          <textarea class="form-control" placeholder="Enter your message" name="message" rows="4"></textarea>
+        </div>
+        <!-- زرار الإرسال -->
+        <input type="button" class="btn btn-primary" value="Send">
+        
+      </form>
+
+      <!-- أيقونات التواصل -->
+      <div class="mb-5">
+        <a href="https://www.facebook.com/share/14L3F689EZk/" class="me-2"><i class="fa-brands fa-facebook"></i></a>
+        <a href="tel:+201225491296" class="me-2"><i class="fa-brands fa-square-whatsapp"></i></a>
+        <a href="https://www.instagram.com/mohmed.aymn.56?igsh=OXBub3ZlYnduZDdj" class="me-2"><i class="fa-brands fa-square-instagram"></i></a>
+        <a href="https://t.me/it_hamo" class="me-2"><i class="fa-brands fa-telegram"></i></a>
+        <a href="tel:+201155803770" class="me-2"><i class="fa-solid fa-phone"></i></a>
+        <a href="https://maps.app.goo.gl/UUmgspB6z1tumN1Q9"><i class="fa-solid fa-location-dot"></i></a>
+      </div>
+    </main>
+    <!-- الفوتر -->
+     <footer class="bg-light py-1 text-center ">
+      <p>Alshifaa &copy; All Problems Are Saved</p>
+    </footer>
+    <!-- جافاسكريبت بتاع Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  </body>
+</html>

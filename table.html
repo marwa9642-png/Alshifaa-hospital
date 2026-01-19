@@ -1,0 +1,157 @@
+<!doctype html>
+<!-- يحدد أن الصفحة HTML5 -->
+
+<html lang="en">
+<!-- بداية الصفحة وتحديد اللغة الإنجليزية -->
+
+  <head>
+    <!-- رأس الصفحة يحتوي على إعدادات الصفحة وملفات مساعدة -->
+
+    <meta charset="utf-8">
+    <!-- الترميز المستخدم في الصفحة لضمان دعم جميع الأحرف -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- يجعل الصفحة متجاوبة مع جميع الأجهزة -->
+
+    <title>Appointment Table - ALshifaa</title>
+    <!-- عنوان الصفحة الذي يظهر في تبويب المتصفح -->
+
+    <link rel="shortcut icon" href="https://cdn-icons-png.flaticon.com/512/6730/6730268.png" type="image/x-icon">
+    <!-- أيقونة الصفحة التي تظهر في التبويب -->
+
+    <link rel="stylesheet" href="style.css">
+    <!-- ربط ملف CSS خارجي لتصميم الصفحة -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <!-- ربط مكتبة Bootstrap لتصميم سريع ومتجاوب -->
+  </head>
+
+  <body>
+    <!-- بداية محتوى الصفحة -->
+    <header>
+      <!-- بداية الهيدر (القائمة العلوية) -->
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <!-- شريط التنقل الرئيسي -->
+        <div class="container-fluid"> 
+           <a class="navbar-brand" href="index.html">
+            <!-- أيقونة SVG داخل اللوجو -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+              <path d="M8.5 5.034v1.1l.953-.55.5.867L9 7l.953.55-.5.866-.953-.55v1.1h-1v-1.1l-.953.55-.5-.866L7 7l-.953-.55.5-.866.953.55v-1.1zM13.25 9a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5a.25.25 0 0 0 .25-.25v-.5a.25.25 0 0 0-.25-.25zM13 11.25a.25.25 0 0 1 .25-.25h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5a.25.25 0 0 1-.25-.25zm.25 1.75a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5a.25.25 0 0 0 .25-.25v-.5a.25.25 0 0 0-.25-.25zm-11-4a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5A.25.25 0 0 0 3 9.75v-.5A.25.25 0 0 0 2.75 9zm0 2a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5a.25.25 0 0 0 .25-.25v-.5a.25.25 0 0 0-.25-.25zM2 13.25a.25.25 0 0 1 .25-.25h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5a.25.25 0 0 1-.25-.25z"/>
+              <path d="M5 1a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1a1 1 0 0 1 1 1v4h3a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h3V3a1 1 0 0 1 1-1zm2 14h2v-3H7zm3 0h1V3H5v12h1v-3a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1zm0-14H6v1h4zm2 7v7h3V8zm-8 7V8H1v7z"/>
+            </svg>
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <!-- زر لفتح وغلق القائمة في الأجهزة الصغيرة -->
+
+          <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+            <!-- قائمة التنقل القابلة للطي -->
+            <ul class="navbar-nav">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+              <li class="nav-item"><a class="nav-link" href="service.html">Services</a></li>
+              <li class="nav-item"><a class="nav-link" href="doctor.html">Doctors</a></li>
+              <li class="nav-item"><a class="nav-link" href="table.html">Times</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+            </ul>
+            <!-- الروابط الموجودة في الناف بار -->
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="container-lg mt-4">
+      <!-- المحتوى الرئيسي للصفحة مع حاوية كبيرة وهامش علوي -->
+
+      <h1 class="display-6 mb-3 text-md-center ">Appointment Table</h1>
+      <!-- عنوان رئيسي للصفحة -->
+
+      <p class="lead mb-4 text-md-center">Find your doctor and know their timings</p>
+      <!-- وصف الصفحة -->
+
+      <div class="table-responsive">
+        <!-- حاوية تجعل الجدول متجاوب على جميع الأجهزة -->
+
+        <table class="table table-bordered table-hover align-middle text-center">
+          <!-- جدول بتنسيق Bootstrap: حدود، تأثير hover، محاذاة وسطية للخلايا -->
+
+          <thead class="table-light">
+            <!-- رأس الجدول بخلفية فاتحة -->
+            <tr>
+              <th>Doctors</th>
+              <th>Specialty</th>
+              <th>Monday</th>
+              <th>Tuesday</th>
+              <th>Wednesday</th>
+              <th>Thursday</th>
+              <th>Friday</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- جسم الجدول مع بيانات الأطباء وأوقات عملهم -->
+            <tr>
+              <td>Dr: Asmaa Nasser</td>
+              <td>General Surgeon</td>
+              <td>9am - 1pm</td>
+              <td>10am - 2pm</td>
+              <td>9am - 1pm</td>
+              <td>Closed</td>
+              <td>9am - 12pm</td>
+            </tr>
+            <tr>
+              <td>Dr: Micheel Esaa</td>
+              <td>Eye Surgery</td>
+              <td>Closed</td>
+              <td>9am - 1pm</td>
+              <td>9am - 3pm</td>
+              <td>10am - 3pm</td>
+              <td>Closed</td>
+            </tr>
+            <tr>
+              <td>Dr: Hassan Mohamed</td>
+              <td>Radiology Consultant</td>
+              <td>9am - 12pm</td>
+              <td>Closed</td>
+              <td>9am - 1pm</td>
+              <td>10am - 2pm</td>
+              <td>10am - 1pm</td>
+            </tr>
+            <tr>
+              <td>Dr: Safa Mahmoud</td>
+              <td>Consultant Pediatrician</td>
+              <td>11am - 1pm</td>
+              <td>11am - 2pm</td>
+              <td>Closed</td>
+              <td>12am - 3pm</td>
+              <td>9am - 12pm</td>
+            </tr>
+            <tr>
+              <td>Dr: Hager Ebrihem</td>
+              <td>Physical Therapist</td>
+              <td>9am - 1pm</td>
+              <td>8am - 2pm</td>
+              <td>Closed</td>
+              <td>1am - 3pm</td>
+              <td>8am - 12pm</td>
+            </tr>
+            <tr>
+              <td>Dr: Ahmed Mostafa</td>
+              <td>Emergency</td>
+              <td>10am - 1pm</td>
+              <td>9am - 12pm</td>
+              <td>8am - 2pm</td>
+              <td>Closed</td>
+              <td>11am - 3pm</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+    <footer class="bg-light py-1 text-center fixed-bottom">
+      <p>Alshifaa &copy; All Problems Are Saved</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <!-- مكتبة JavaScript الخاصة بـ Bootstrap لتفعيل التفاعلات مثل القائمة المنسدلة -->
+  </body>
+</html>
